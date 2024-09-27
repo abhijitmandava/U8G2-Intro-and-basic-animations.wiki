@@ -37,7 +37,13 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 
 Include the u8g2 library with
 
-`#include <U8g2lib.h>
+`#include <U8g2lib.h>`
+
+
+
+
+***
+
 
 
 ### Step 2 - Initialization
@@ -56,12 +62,14 @@ We do that by calling the respective function (called as constructor) as given i
 It will be a large complicated line of code, but its the only line of code you need to finish this step.
 
 if you only want the gist:
-`U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({Orientation});`
+`U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({[Rotation](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#rotation)});`
 
 example constructor for [this display](https://content.instructables.com/FVE/WQFN/IWE4JTPL/FVEWQFNIWE4JTPL.png?auto=webp&frame=1&width=320&md=MjAxNi0xMi0wNyAxMDowMTozNi4w):
-`U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0)`
+`U8G2_PCD8544_84X48_F_4W_HW_SPI(U8G2_R0)`
 
-> [Constructors in C++](https://www.geeksforgeeks.org/constructors-c/)
+
+
+> Additional reading: Constructors in C++
 
 ### Step 3 - 
 
@@ -73,6 +81,12 @@ example constructor for [this display](https://content.instructables.com/FVE/WQF
 
 `This is the final line of code`
 
+
+
+
+> Additional reading: Setup tutorial from the author
+
 ## Sources
 
 [Setup Tutorial from the author](https://github.com/olikraus/u8g2/wiki/setup_tutorial)
+[Constructors in C++](https://www.geeksforgeeks.org/constructors-c/)
