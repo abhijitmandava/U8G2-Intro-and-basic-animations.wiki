@@ -62,7 +62,7 @@ We do that by calling the respective function (called as constructor) as given i
 It will be a large complicated line of code, but its the only line of code you need to finish this step.
 
 if you only want the gist:
-`U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({[Rotation](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#rotation)});`
+`U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({`[Rotation](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#rotation)`});`
 
 example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-arduino-tutorial/) display:
 `U8G2_PCD8544_84X48_F_4W_HW_SPI(U8G2_R0)`
