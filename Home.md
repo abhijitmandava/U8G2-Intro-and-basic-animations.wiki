@@ -1,4 +1,4 @@
-# U8G2 intro and animation basics
+# U8G2 intro
 
 Welcome to the wiki! I hope you have verified that you have a proper internet connection as well as a reasonably fast device and browser. For this tutorial, it is strongly recommended to use Wokwi and not tinkerCAD for faster code testing. You are recommended to create an account in Wokwi as it will allow you to save your work and restore it upon page refresh.
 
@@ -63,7 +63,7 @@ example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-ar
 `U8G2_PCD8544_84X48_F_4W_HW_SPI(U8G2_R0)`
 
 
-
+<br><br><br>
 > Additional reading: Constructors in C++
 
 ***
@@ -81,6 +81,7 @@ The program needs to know the address of the display (0x7A which is analogous to
 
 The library needs to be explicitly started and this is done by the second line of code.
 
+***
 
 ### Step 4 - Loop
 
