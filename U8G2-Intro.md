@@ -1,11 +1,9 @@
-# U8G2 intro
-
 Welcome to the wiki! I hope you have verified that you have a proper internet connection as well as a reasonably fast device and browser. For this tutorial, it is strongly recommended to use Wokwi and not tinkerCAD for faster code testing. You are recommended to create an account in Wokwi as it will allow you to save your work and restore it upon page refresh.
 
 
 
 
-## Wiring
+# Wiring
 
 Please add **SSD1306 OLED Display** and create the wiring as follows taking care to ensure the pins match the connection table:
 
@@ -23,7 +21,7 @@ Please add **SSD1306 OLED Display** and create the wiring as follows taking care
 > help with dictation
 
 
-## Library installation:
+# Library installation:
 
 Install the u8g2 library in Wokwi. You can do that by going to library manager and selecting the **+** icon.
 
@@ -31,9 +29,9 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 ![Screenshot 2024-09-27 225217](https://github.com/user-attachments/assets/953cb8a8-51da-4c3e-99e5-24e4b60ab3cc)
 
 
-## Coding:
+# Coding:
 
-### Step 1 - Includes
+## Step 1 - Includes
 
 Include the u8g2 library with
 
@@ -41,7 +39,7 @@ Include the u8g2 library with
 
 ***
 
-### Step 2 - Initialization
+## Step 2 - Initialization
 
 Here's some info about the display:<br>
 
@@ -68,7 +66,7 @@ example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-ar
 
 ***
 
-### Step 3 - Setup
+## Step 3 - Setup
 
 In this step we'll write the code to setup the program (we have only finished setting up the display in the previous step).
 
@@ -83,7 +81,7 @@ The library needs to be explicitly started and this is done by the second line o
 
 ***
 
-### Step 4 - Loop
+## Step 4 - Loop
 
 There are two methods for writing the program and this tutorial will explain the first one:
 
@@ -100,7 +98,7 @@ after clicking the play button, the compilation (translation from your code to b
 <br><br><br>
 > Additional reading: Setup tutorial from the author
 
-## Sources
+# Sources
 
 [Setup Tutorial from the author](https://github.com/olikraus/u8g2/wiki/setup_tutorial)<br>
 [Constructors in C++](https://www.geeksforgeeks.org/constructors-c/)<br>
