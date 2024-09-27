@@ -39,12 +39,7 @@ Include the u8g2 library with
 
 `#include <U8g2lib.h>`
 
-
-
-
 ***
-
-
 
 ### Step 2 - Initialization
 
@@ -71,27 +66,40 @@ example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-ar
 
 > Additional reading: Constructors in C++
 
-### Step 3 - 
+***
+
+### Step 3 - Setup
 
 In this step we'll write the code to setup the program (we have only finished setting up the display in the previous step).
 
-    void setup(){
+    void setup(void){
       u8g2_SetI2CAddress(&u8g2, 0x7A);
       u8g2.begin();
     }
 
-The program needs to know the address of the display (analogous to our nickname) to use while talking to the display. The first line of code deals with this
+The program needs to know the address of the display (0x7A which is analogous to our nickname) to use while talking to the display. The first line of code deals with this. There maybe other displays with different names like 0x7D
 
 The library needs to be explicitly started and this is done by the second line of code.
 
-`This is the final line of code`
+
+### Step 4 - Loop
+
+There are two methods for writing the program and this tutorial will explain the first one:
+
+    void loop(void){
+      u8g2.clearBuffer();
+      u8g2.setDrawColor(1);
+      u8g2.drawStr(20, 20, "Hello!");
+      u8g2.sendBuffer();
+    }
+
+after clicking the play button, the compilation (translation from your code to binary) should take between 30s and 1 min. It maybe faster or slower depending on the power of your handset. 
 
 
-
-
+<br><br><br>
 > Additional reading: Setup tutorial from the author
 
 ## Sources
 
-[Setup Tutorial from the author](https://github.com/olikraus/u8g2/wiki/setup_tutorial)
-[Constructors in C++](https://www.geeksforgeeks.org/constructors-c/)
+[Setup Tutorial from the author](https://github.com/olikraus/u8g2/wiki/setup_tutorial)<br>
+[Constructors in C++](https://www.geeksforgeeks.org/constructors-c/)<br>
