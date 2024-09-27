@@ -10,10 +10,12 @@ As discussed earlier
 
 Please add **SSD1306 OLED Display** and create the wiring as follows taking care to ensure the pins match the connection table:
 
-| OLED  | Arduino |
-| ------------- | ------------- |
-| GND  | GND  |
+| OLED | Arduino |
+| ---- | --- |
+| GND  | GND |
 | VCC  | 5V  |
+| SCL  | A5  |
+| SDA  | A4  |
 
 ![Screenshot 2024-09-27 224222](https://github.com/user-attachments/assets/7523094a-8256-4d84-bed6-a54a1bb65f80)
 
