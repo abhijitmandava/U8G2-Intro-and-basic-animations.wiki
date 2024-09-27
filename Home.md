@@ -1,11 +1,11 @@
-# U8G2 intro and animation basics:-
+# U8G2 intro and animation basics
 
 Welcome to the wiki! I hope you have verified that you have a proper internet connection as well as a reasonably fast device and browser. For this tutorial, it is strongly recommended to use Wokwi and not tinkerCAD for faster code testing. You are recommended to create an account in Wokwi as it will allow you to save your work and restore it upon page refresh.
 
 
 
 
-## Wiring:
+## Wiring
 
 Please add **SSD1306 OLED Display** and create the wiring as follows taking care to ensure the pins match the connection table:
 
@@ -35,8 +35,16 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 
 ### Step 1 - Includes
 
+Include the u8g2 library with
+
+`#include <U8g2lib.h>
+
 
 ### Step 2 - Initialization
+
+Here's some info about the display:
+
+Brand: `ㄟ( ▔, ▔ )ㄏ `
 
 
 ### Step 3 - 
@@ -48,3 +56,7 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 
 
 `This is the final line of code`
+
+## Sources
+
+[Setup Tutorial from the author](https://github.com/olikraus/u8g2/wiki/setup_tutorial)
