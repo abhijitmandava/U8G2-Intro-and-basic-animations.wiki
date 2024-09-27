@@ -48,12 +48,12 @@ Include the u8g2 library with
 
 ### Step 2 - Initialization
 
-Here's some info about the display:
+Here's some info about the display:<br>
 
-Display Name (Think brand and model): 🤷🏽‍♂️
-Controller                          : `SSD1306`
-Display Resolution                  : `128 px X 64 px`
-Communication protocol              : `Hardware I2C`
+Display Name (Think brand and model): 🤷🏽‍♂️<br>
+Controller                          : `SSD1306`<br>
+Display Resolution                  : `128 px X 64 px`<br>
+Communication protocol              : `Hardware I2C`<br>
 
 Now we need to initialize the library to cater to our specific display.
 
@@ -64,7 +64,7 @@ It will be a large complicated line of code, but its the only line of code you n
 if you only want the gist:
 `U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({[Rotation](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#rotation)});`
 
-example constructor for [this display](https://content.instructables.com/FVE/WQFN/IWE4JTPL/FVEWQFNIWE4JTPL.png?auto=webp&frame=1&width=320&md=MjAxNi0xMi0wNyAxMDowMTozNi4w):
+example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-arduino-tutorial/) display:
 `U8G2_PCD8544_84X48_F_4W_HW_SPI(U8G2_R0)`
 
 
