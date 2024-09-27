@@ -44,8 +44,24 @@ Include the u8g2 library with
 
 Here's some info about the display:
 
-Brand: `ㄟ( ▔, ▔ )ㄏ `
+Display Name (Think brand and model): 🤷🏽‍♂️
+Controller                          : `SSD1306`
+Display Resolution                  : `128 px X 64 px`
+Communication protocol              : `Hardware I2C`
 
+Now we need to initialize the library to cater to our specific display.
+
+We do that by calling the respective function (called as constructor) as given in the [documentation](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#constructor-name). 
+
+It will be a large complicated line of code, but its the only line of code you need to finish this step.
+
+if you only want the gist:
+`U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({Orientation});`
+
+example constructor for [this display](https://content.instructables.com/FVE/WQFN/IWE4JTPL/FVEWQFNIWE4JTPL.png?auto=webp&frame=1&width=320&md=MjAxNi0xMi0wNyAxMDowMTozNi4w):
+`U8G2_SSD1306_128X64_NONAME_F_HW_I2C u8g2(U8G2_R0)`
+
+> [Constructors in C++](https://www.geeksforgeeks.org/constructors-c/)
 
 ### Step 3 - 
 
