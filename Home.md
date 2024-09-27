@@ -1,9 +1,8 @@
 # U8G2 intro and animation basics:-
 
-Welcome to the wiki! I hope you have verified that you have a proper internet connection as well as a reasonably fast device and browser.
+Welcome to the wiki! I hope you have verified that you have a proper internet connection as well as a reasonably fast device and browser. For this tutorial, it is strongly recommended to use Wokwi and not tinkerCAD for faster code testing. You are recommended to create an account in Wokwi as it will allow you to save your work and restore it upon page refresh.
 
-As discussed earlier 
- - add more text
+
 
 
 ## Wiring:
@@ -19,8 +18,9 @@ Please add **SSD1306 OLED Display** and create the wiring as follows taking care
 
 ![Screenshot 2024-09-27 224222](https://github.com/user-attachments/assets/7523094a-8256-4d84-bed6-a54a1bb65f80)
 
-If you're wondering why
--add some more lines
+> If you're wondering why
+> add some more lines
+> help with dictation
 
 
 ## Library installation:
@@ -33,7 +33,7 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 
 ## Coding:
 
-### Step 1 - Inclusion
+### Step 1 - Includes
 
 
 ### Step 2 - Initialization
