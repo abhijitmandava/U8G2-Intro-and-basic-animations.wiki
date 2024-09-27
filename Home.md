@@ -73,11 +73,16 @@ example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-ar
 
 ### Step 3 - 
 
+In this step we'll write the code to setup the program (we have only finished setting up the display in the previous step).
 
-    This is some code
-    This is the next line of code
-    This is the third line of code
+    void setup(){
+      u8g2_SetI2CAddress(&u8g2, 0x7A);
+      u8g2.begin();
+    }
 
+The program needs to know the address of the display (analogous to our nickname) to use while talking to the display. The first line of code deals with this
+
+The library needs to be explicitly started and this is done by the second line of code.
 
 `This is the final line of code`
 
