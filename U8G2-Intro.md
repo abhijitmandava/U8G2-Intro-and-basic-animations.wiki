@@ -130,8 +130,10 @@ After clicking the play button, the compilation (translation from your code to b
 
 Now add `YOUR NAME` beneath hello to finish the first half of today's tutorial.
 
+> Task 5: Finish void loop()
+
 <br><br><br>
-> Task 5: Writing your name
+> Task 6: Writing your name
 
 # Sources
 
