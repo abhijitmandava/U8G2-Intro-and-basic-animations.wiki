@@ -16,9 +16,8 @@ Please add **SSD1306 OLED Display** and create the wiring as follows taking care
 
 ![Screenshot 2024-09-27 224222](https://github.com/user-attachments/assets/7523094a-8256-4d84-bed6-a54a1bb65f80)
 
-> If you're wondering why
-> add some more lines
-> help with dictation
+> If you are wondering why Arduino has hardware I2C and we plan on using that. Because it is faster. Alternatively you can use the software I2C by using 
+the respective constructor. Hardware I2C is connected to pins A4 & A5. Software I2C is connected to any pin that you write in the constructor. 
 
 
 # Library installation:
