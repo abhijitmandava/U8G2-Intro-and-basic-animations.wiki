@@ -30,8 +30,8 @@ However, as you may have realised, you don't know how to make the Arduino repeat
 
 ### While Loop
 
-A ‘while’ loop works like this:
-The code enclosed in the `{ }` will be run repeatedly until the condition enclosed in `( )` is true.
+A `while` loop works like this:
+The `code` enclosed in the `{ }` will be run repeatedly **until** the condition enclosed in `( )` is true.
 
 For example, in:
 <br>
