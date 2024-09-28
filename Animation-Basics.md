@@ -41,7 +41,7 @@ The code enclosed in the { } will be run repeatedly until the condition enclosed
 
 For example: 
 In
-    While (i<10) {
+    while (i<10) {
       // code
       i++; 
     }
@@ -53,7 +53,7 @@ A ‘for’ loop is like a ‘while’ loop but it has a finite repetitions.
 The number of repetitions can be defined by writing the conditions with this ( ) in the ‘for’ loop.
 For example to implement the above ‘while’ loop in a ‘for’ loop:
 
-    For (i=0; i<10; i++) {
+    for (i=0; i<10; i++) {
       // code 
     }
 
