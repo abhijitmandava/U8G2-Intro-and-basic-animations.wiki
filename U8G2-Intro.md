@@ -73,11 +73,19 @@ In this step we'll write the code to setup the program (we have only finished se
     void setup(void){
       u8g2_SetI2CAddress(&u8g2, 0x7A);
       u8g2.begin();
+      u8g2.setFont(u8g2_font_VCR_OSD_mu);
+      pinMode(13, OUTPUT);
     }
 
 The program needs to know the address of the display (0x7A which is analogous to our nickname) to use while talking to the display. The first line of code deals with this. There maybe other displays with different names like 0x7D
 
 The library needs to be explicitly started and this is done by the second line of code.
+
+The third line of code is used to set the font of text. If you're interested in changing the font, please replace the value in brackets with anything from [this](https://github.com/olikraus/u8g2/wiki/fntlist16#15-pixel-height) list. The part of text to copy is shown below.
+
+![Screenshot 2024-09-28 101903](https://github.com/user-attachments/assets/d5dde597-7cfe-4b10-bfab-d92b0bc7421d)
+
+
 
 ***
 
@@ -86,10 +94,13 @@ The library needs to be explicitly started and this is done by the second line o
 There are two methods for writing the program and this tutorial will explain the first one:
 
     void loop(void){
+      digitalWrite(13, HIGH);
       u8g2.clearBuffer();
       u8g2.setDrawColor(1);
       u8g2.drawStr(20, 20, "HELLO!");
       u8g2.sendBuffer();
+      digitalWrite(13, LOW);
+      delay(2000);
     }
 
 The first line of code clears the buffer. We need to do this to have a fresh start. 
@@ -106,9 +117,9 @@ After clicking the play button, the compilation (translation from your code to b
 
 ***
 
-Step 5 - Writing your name
+## Step 5 - Writing your name
 
-Now replace the text with "HELLO `YOUR NAME`" to finish the first half of today's tutorial.
+Now add `YOUR NAME` beneath hello to finish the first half of today's tutorial.
 
 <br><br><br>
 > Additional reading: Setup tutorial from the author
