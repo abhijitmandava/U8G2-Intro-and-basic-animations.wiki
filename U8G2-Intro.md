@@ -1,8 +1,6 @@
 Welcome to the wiki! I hope you have verified that you have a proper internet connection as well as a reasonably fast device and browser. For this tutorial, it is strongly recommended to use Wokwi and not tinkerCAD for faster code testing. You are recommended to create an account in Wokwi as it will allow you to save your work and restore it upon page refresh.
 
-
-
-
+<br><br><br>
 # Wiring
 
 Please add **SSD1306 OLED Display** and create the wiring as follows taking care to ensure the pins match the connection table:
@@ -32,7 +30,7 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 ![Screenshot 2024-09-27 225217](https://github.com/user-attachments/assets/953cb8a8-51da-4c3e-99e5-24e4b60ab3cc)
 
 > Task 2: Complete library installation
-
+<br><br><br>
 # Coding:
 
 ## Step 1 - Includes
