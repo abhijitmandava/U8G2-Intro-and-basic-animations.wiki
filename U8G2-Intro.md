@@ -116,7 +116,7 @@ The first line of code clears the buffer. We need to do this to have a fresh sta
 
 The next line of code sets the draw color to white or blue or yellow depending on your display. You can know about this by asking the seller about the display. 
 
-The third line of code writes a text “HELLO!”);
+The third line of code writes a text “HELLO!” with coordinates 20(x),20(y);
 
 We use all CAPS because of the Font selected in the setup. You may change the font by replacing the text with a different text that is mentioned in this link. 
 
