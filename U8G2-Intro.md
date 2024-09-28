@@ -30,6 +30,8 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 ![Screenshot 2024-09-27 225217](https://github.com/user-attachments/assets/953cb8a8-51da-4c3e-99e5-24e4b60ab3cc)
 
 > Task 2: Complete library installation
+
+
 <br><br><br>
 # Coding:
 
