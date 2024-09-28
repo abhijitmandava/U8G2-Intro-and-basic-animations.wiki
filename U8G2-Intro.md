@@ -62,7 +62,7 @@ if you only want the gist:
 `U8G2_{Controller}_{Display resolution}_{Display Name}_F_HW_I2C u8g2({`[Rotation](https://github.com/olikraus/u8g2/wiki/u8g2setupcpp#rotation)`});`
 
 example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-arduino-tutorial/) display:
-`U8G2_PCD8544_84X48_F_4W_HW_SPI(U8G2_R0)`
+`U8G2_PCD8544_84X48_F_4W_HW_SPI u8g2(U8G2_R0);`
 
 
 <br><br><br>
