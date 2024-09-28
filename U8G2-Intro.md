@@ -81,7 +81,11 @@ The program needs to know the address of the display (0x7A which is analogous to
 
 The library needs to be explicitly started and this is done by the second line of code.
 
-The third line of code is used to set the font of text. If you're interested in changing the font, please replace the value in brackets with anything from [this](https://github.com/olikraus/u8g2/wiki/fntlist16#15-pixel-height) list. The part of text to copy is shown below.
+The third line of code is used to set the font of text. 
+
+The fourth lime of code should be recognizable to you. If not, please contact me immediately. 
+
+If you're interested in changing the font, please replace the value in brackets with anything from [this](https://github.com/olikraus/u8g2/wiki/fntlist16#15-pixel-height) list. The part of text to copy is shown below.
 
 ![Screenshot 2024-09-28 101903](https://github.com/user-attachments/assets/d5dde597-7cfe-4b10-bfab-d92b0bc7421d)
 
