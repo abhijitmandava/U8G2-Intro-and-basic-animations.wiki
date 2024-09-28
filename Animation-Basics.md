@@ -17,8 +17,14 @@ Here is how you draw a pixel:
 ## Drawing a pixel
 
 The code to draw a pixel is 
-
 `u8g2.drawPixel(x, y)`
+<br>
+Where x corresponds to position in x axis and y to position in y axis.
+<br>
+
+> Task 8: Draw a pixel at the center, and all 4 corners of the screen
+
+
 
 
 However, as you may have realised, you don't know how to make the Arduino repeat actions.
