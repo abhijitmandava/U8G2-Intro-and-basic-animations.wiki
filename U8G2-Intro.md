@@ -108,7 +108,8 @@ After clicking the play button, the compilation (translation from your code to b
 
 Step 5 - Writing your name
 
-Now replace the text with "Hello `your name`"
+Now replace the text with "HELLO `YOUR NAME`" to finish the first half of today's tutorial.
+
 <br><br><br>
 > Additional reading: Setup tutorial from the author
 
