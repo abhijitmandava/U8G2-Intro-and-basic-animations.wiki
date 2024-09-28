@@ -42,7 +42,7 @@ For example, in:
     }
 
 <br>
-The Arduino increments i until i exceeds 10 and executes the `code` for every time it increments i.
+The Arduino increments i until i exceeds 10 and executes the  `code`  for every time it increments i.
 <br>
 
 ### For Loop
