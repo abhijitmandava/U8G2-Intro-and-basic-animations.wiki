@@ -1,9 +1,10 @@
-#Animation basics
+# Animation basics
 
 Hopefully you have accomplished getting your name displayed on the OLED. Now you will learn how the display draws various graphics and animate them. 
 
 ***
 <br>
+
 ## Drawing a pixel
 
 The code to draw a pixel is 
@@ -26,6 +27,7 @@ To draw a line, you first draw a pixel, another next to it and keep repeating ti
 However, as you may have realised, you don't know how to make the Arduino repeat actions. We use loops to achieve this, so it is important to familiarise yourselves with at least "for" and "while" loops.
 
 <br>
+
 ### While Loop
 
 A ‘while’ loop works like this:
@@ -42,6 +44,7 @@ For example, in:
 <br>
 The Arduino increments i until i exceeds 10 and executes the `code` for every time it increments i.
 <br>
+
 ### For Loop
 
 A `for` loop is like a `while` loop but it has a finite repetitions. 
@@ -66,6 +69,7 @@ Then the Arduino counts from i = 0 until i < 10, i.e: (0,2,4,6,8) and executes t
 
 ***
 <br>
+
 ## Drawing a bar
 
 To draw a bar you draw a vertical line, draw another next to it and repeat it till you have a bar of your desired length.
@@ -74,6 +78,7 @@ To draw a bar you draw a vertical line, draw another next to it and repeat it ti
 
 ***
 <br>
+
 ## Drawing a square (Optional)
 
 To draw a square you draw 4 lines consecutively just like you do on paper.
@@ -82,6 +87,7 @@ To draw a square you draw 4 lines consecutively just like you do on paper.
 
 ***
 <br>
+
 ## Drawing a circle (Optional)
 
 Circle, figure-8 and 3d objects like cubes are slightly more tricky and involve coming up with multivariable equations.
@@ -95,6 +101,7 @@ The equation for a circle is:
 > Task 11: Draw a circle and erase it by implementing the above equation in code.
 
 ***
+
 <br><br>
 > If you can code in a manner that will utilise the inherent loop in void loop() (You deserve a chocolate 😃). 
 <br><br>
