@@ -30,7 +30,7 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 
 ![Screenshot 2024-09-27 225217](https://github.com/user-attachments/assets/953cb8a8-51da-4c3e-99e5-24e4b60ab3cc)
 
-Task 2: Complete library installation
+> Task 2: Complete library installation
 
 # Coding:
 
@@ -65,7 +65,7 @@ example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-ar
 
 
 <br><br><br>
-> Additional reading: Constructors in C++
+
 > Task 3: Write include(s) and constructor(s)
 
 ***
@@ -93,7 +93,7 @@ If you're interested in changing the font, please replace the value in brackets 
 
 ![Screenshot 2024-09-28 101903](https://github.com/user-attachments/assets/d5dde597-7cfe-4b10-bfab-d92b0bc7421d)
 
-
+> Task 4: Finish void setup()
 
 ***
 
@@ -130,7 +130,7 @@ After clicking the play button, the compilation (translation from your code to b
 Now add `YOUR NAME` beneath hello to finish the first half of today's tutorial.
 
 <br><br><br>
-> Additional reading: Setup tutorial from the author
+> Task 5: Writing your name
 
 # Sources
 
