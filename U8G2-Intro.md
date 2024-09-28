@@ -16,9 +16,11 @@ Please add **SSD1306 OLED Display** and create the wiring as follows taking care
 
 ![Screenshot 2024-09-27 224222](https://github.com/user-attachments/assets/7523094a-8256-4d84-bed6-a54a1bb65f80)
 
+> Task 1: Finish wiring
+
 <br>
-> If you are wondering why, Arduino has hardware I2C and we will use that as it is faster. Alternatively, you can use the software I2C by using 
-the respective constructor. Hardware I2C is connected to pins A4 & A5. Software I2C is connected to any pin that you write in the constructor. 
+_If you are wondering why, Arduino has hardware I2C and we will use that as it is faster. Alternatively, you can use the software I2C by using 
+the respective constructor. Hardware I2C is connected to pins A4 & A5. Software I2C is connected to any pin that you write in the constructor._
 
 <br><br><br>
 # Library installation:
@@ -28,6 +30,7 @@ Install the u8g2 library in Wokwi. You can do that by going to library manager a
 
 ![Screenshot 2024-09-27 225217](https://github.com/user-attachments/assets/953cb8a8-51da-4c3e-99e5-24e4b60ab3cc)
 
+Task 2: Complete library installation
 
 # Coding:
 
@@ -63,6 +66,7 @@ example constructor for [this](https://lastminuteengineers.com/nokia-5110-lcd-ar
 
 <br><br><br>
 > Additional reading: Constructors in C++
+> Task 3: Write include(s) and constructor(s)
 
 ***
 
