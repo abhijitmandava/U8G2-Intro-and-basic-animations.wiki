@@ -19,11 +19,9 @@ Please add **SSD1306 OLED Display** and create the wiring as follows taking care
 > Task 1: Finish wiring
 
 <br>
-> If you are wondering why, Arduino has hardware I2C and we will use that as it is faster. 
-> Alternatively, you can use the software I2C by using 
-the respective constructor. 
-> Hardware I2C is connected to pins A4 & A5. 
-> Software I2C is connected to any pin that you write in the constructor.
+
+> If you are wondering why, Arduino has hardware I2C and we will use that as it is faster. Alternatively, you can use the software I2C by using 
+the respective constructor. Hardware I2C is connected to pins A4 & A5. Software I2C is connected to any pin that you write in the constructor.
 
 <br><br><br>
 # Library installation:
