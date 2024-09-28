@@ -16,10 +16,11 @@ Please add **SSD1306 OLED Display** and create the wiring as follows taking care
 
 ![Screenshot 2024-09-27 224222](https://github.com/user-attachments/assets/7523094a-8256-4d84-bed6-a54a1bb65f80)
 
-> If you are wondering why Arduino has hardware I2C and we plan on using that. Because it is faster. Alternatively you can use the software I2C by using 
+<br>
+> If you are wondering why, Arduino has hardware I2C and we will use that as it is faster. Alternatively, you can use the software I2C by using 
 the respective constructor. Hardware I2C is connected to pins A4 & A5. Software I2C is connected to any pin that you write in the constructor. 
 
-
+<br><br><br>
 # Library installation:
 
 Install the u8g2 library in Wokwi. You can do that by going to library manager and selecting the **+** icon.
@@ -87,13 +88,27 @@ There are two methods for writing the program and this tutorial will explain the
     void loop(void){
       u8g2.clearBuffer();
       u8g2.setDrawColor(1);
-      u8g2.drawStr(20, 20, "Hello!");
+      u8g2.drawStr(20, 20, "HELLO!");
       u8g2.sendBuffer();
     }
 
-after clicking the play button, the compilation (translation from your code to binary) should take between 30s and 1 min. It maybe faster or slower depending on the power of your handset. 
+The first line of code clears the buffer. We need to do this to have a fresh start. 
 
+The next line of code sets the draw color to white or blue or yellow depending on your display. You can know about this by asking the seller about the display. 
 
+The third line of code writes a text “HELLO!”);
+
+We use all CAPS because of the Font selected in the setup. You may change the font by replacing the text with a different text that is mentioned in this link. 
+
+The final line of code concludes the program by sending our data to the display.
+
+After clicking the play button, the compilation (translation from your code to binary) should take between 30s and 1 min. It maybe faster or slower depending on the power of your handset. 
+
+***
+
+Step 5 - Writing your name
+
+Now replace the text with "Hello `your name`"
 <br><br><br>
 > Additional reading: Setup tutorial from the author
 
